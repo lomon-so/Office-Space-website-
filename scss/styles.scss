@@ -1,0 +1,143 @@
+.xl-text {
+    font-size: 75px;
+}
+
+// Nav btn 
+.nav-item .btn {
+    padding: 0.5rem 0.5rem;
+    font-weight: 700;
+    
+}
+
+// Scroll 
+.navbar-sticky {
+    // background: #fff !important;
+    opacity: 0.9;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    
+}
+.navbar {
+    transition: all 0.5s ease-in-out;
+}
+
+.btn-outline-secondary {
+    color: var(--bs-secondary);
+}
+
+.header .decoration-star {
+    top: 70px;
+    left: -200px;
+    width: 500px;
+    opacity: 0.6;
+  
+}
+.header .decoration-star-2 {
+    top: 70px;
+    right: -200px;
+    width: 500px;
+    opacity: 0.6;
+
+}
+
+// Details 
+.details .decoration-star {
+    left: -200px;
+    width: 500px;
+    opacity: 0.6;
+
+}
+.details-2 .decoration-star {
+    right: -200px;
+    width: 500px;
+    opacity: 0.6;
+
+}
+
+.contact .decoration-star {
+    left: -200px;
+    width: 600px;
+}
+
+.to-top-btn {
+    position: fixed;
+    bottom: 13px;
+    top: auto;
+    opacity: 0;
+    right: 20px;
+    background-color: var(--bs-primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+    z-index: 20;
+}
+.to-top-btn img {
+    margin-bottom: 0.25rem;
+    width: 18px;
+
+}
+.to-top-btn {
+    &:hover {
+        background-color: var(--bs-secondary);
+        transform: scale(1.1);
+    }
+}
+.show {
+    opacity: 1;
+}
+
+@media (max-width: 992px ) {
+    .xl-text {
+        font-size: 50px;
+    }
+    .navbar .btn-outline-secondary {
+        margin-top: 15px;
+    }
+    .header {
+        margin: 0% !important;
+        text-align: center;
+    }
+
+    .header .image-container {
+        margin-top: 30px;
+    }
+    .header .decoration-star {
+        left: -100px;
+        width: 250px;
+
+    }
+    .header .decoration-star-2 {    
+        right: -100px;
+        width: 250px;
+    }
+    .services .text-container {
+       text-align: center;
+       margin-bottom: 35px;
+    }
+    .services .col-md-4 {
+        margin-bottom: 30px;
+        border-bottom: 1px solid #ddd;
+    }
+    .details .btn {
+        align-items: center;
+    }
+    .details-2 {
+        margin-top: 45px !important;
+    }
+    .details-2 .decoration-star {
+        top: 300px;
+        right: -200px;
+    }
+
+
+
+}
+@media (max-width: 576px) {
+
+}
