@@ -533,12 +533,13 @@
           <div class="col-lg-6 mt-3">
             <div class="text-container">
               <h2>Contact Us</h2>
-              <form action="">
+              <form action="https://formspree.io/f/meoznwdd" method="POST">
                 <div class="mb-3">
                   <input
                     type="text"
                     class="form-control"
                     id="name"
+                    name="name"
                     placeholder="Enter your name"
                     required
                   />
@@ -548,6 +549,7 @@
                     type="email"
                     class="form-control"
                     id="email"
+                    name="email"
                     placeholder="Enter your email"
                     required
                   />
@@ -557,6 +559,7 @@
                     class="form-control"
                     id="message"
                     rows="9"
+                    name="message"
                     placeholder="Your message here"
                     required
                   ></textarea>
@@ -631,7 +634,7 @@
 
     <!-- Arrow Up Btn -->
     <button id="to-top" class="to-top-btn">
-      <img src="images/up-arrow.png" alt="up-arrow">
+      <img src="images/up-arrow.png" alt="up-arrow" />
     </button>
 
     <!-- Year Section -->
@@ -643,7 +646,6 @@
         </p>
       </strong>
     </section>
-
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
